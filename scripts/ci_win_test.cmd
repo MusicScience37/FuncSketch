@@ -24,7 +24,7 @@
 setlocal EnableDelayedExpansion
 
 @REM Below is used in my runner.
-call "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Auxiliary\\Build\\vcvarsall.bat" x86_x64 || exit /b !ERRORLEVEL!
+call "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Auxiliary\\Build\\vcvarsall.bat" x86_x64 || exit /b !ERRORLEVEL!
 
 @REM Use a short path for build trees of vcpkg to avoid errors due to long paths.
 for %%I in ("%CD%\..\.vb") do set VCPKG_BUILDTREES_ROOT=%%~fI
